@@ -75,7 +75,7 @@ Students & researchers
 Add screenshots or notebook outputs here
 
 🛠️ Installation
-https://github.com/appu415/PASSWORD-STRENGTH-DETECTION-USING-ML.git
+https://github.com/navanathmp/PASSWORD-STRENGTH-DETECTION-USING-ML.git
 ▶️ Usage
 Run the Jupyter Notebook:
 
@@ -95,6 +95,6 @@ This project is licensed under the MIT License.
 ⭐ Support
 If you like this project, give it a ⭐ on GitHub!
 
-👨‍💻 Author
-appu415 Cybersecurity & Machine Learning Enthusiast 🚀
+
+
 
